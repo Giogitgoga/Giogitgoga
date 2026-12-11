@@ -15,8 +15,8 @@ Soy **QA Engineer certificado por TripleTen**, enfocado en asegurar la calidad f
 
 ### 📌 Proyectos Destacados en Quality Assurance
 
-1. **[Urban Scooter — Proyecto Final Integral (E2E, Móvil, API y Automatización)](https://github.com/Giogitgoga/qa-project-Urban-Scooter-es)**
-   Validación completa web y móvil, pruebas de API en Postman, consultas SQL, automatización con Python/Selenium/Pytest y gestión de defectos.
+1. **[Urban Scooter — Proyecto  (E2E, Móvil, API y Automatización)](https://github.com/Giogitgoga/qa-project-Urban-Scooter-es)**
+   Validación "Auditoría de API REST y validación integral del ciclo de vida de mensajeros y pedidos mediante Postman (Collection v2.1), variables de entorno y pruebas negativas") y gestión de defectos.
 2. **[Urban Routes — Pruebas Funcionales Web/Móvil y Automatización](https://github.com/Giogitgoga/qa-project-Urban-Routes-es)**
    Diseño de más de 50 casos de prueba (caja negra), diagramas de flujo, automatización de flujos de reserva y reporte de bugs en Jira.
 3. **[Urban Grocers — Pruebas de Backend y Auditoría de APIs](https://github.com/Giogitgoga/qa-project-Urban-Grocers-app-es)**
